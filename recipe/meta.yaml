@@ -1,5 +1,5 @@
 {% set name = "scikit-fem" %}
-{% set version = "13.0.0" %}
+{% set version = "13.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: de90709766d059938599e60308917059a6621a8514931a507e71dc9a68a6ce09
+  sha256: 19b8b1e200145e9c1835eb1523cd9aec89d0e7c6ad5c482aa23539c62bc162e5
 
 build:
   number: 0
